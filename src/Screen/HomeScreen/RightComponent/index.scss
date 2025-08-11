@@ -1,0 +1,91 @@
+.right-container{
+     height: 100vh;
+     overflow-y: scroll;
+     border: 2px solid black;
+     background-color: rgb(53, 167, 249);
+     padding: 20px;
+     .material-icons{
+        cursor: pointer;
+     }
+     .header{
+       
+        display: flex;
+        justify-content: space-between;
+        padding:10px 0;
+        border-bottom: 2px solid black;
+        .add-folder{
+            display: flex;
+            justify-content: center;
+            font-size: 30px;
+            align-items: center;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            
+        }
+        .title{
+             font-weight: 600;
+                font-size: 40px;
+                color: white;
+        }
+     }
+     .folder-container{
+        .folder-header{
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0;
+             border-bottom: 2px solid black;
+            .folder-header-item{
+                display: flex;
+                gap:20px;
+                align-items: center;
+                button{
+                    background-color: white;
+                    border: none;
+                    display: flex;
+                    align-items: center;
+
+                }
+
+            }
+        }
+        .cards-container{
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap:20px;
+            justify-content: space-between;
+            .card{
+                display: flex;
+                border-radius: 10px;
+                border: 2px solid rgb(0, 0, 0);
+                box-shadow: 2px 2px 5px grey;
+                cursor: pointer;
+                width: 30%;
+                gap:10px;
+                justify-content: space-between;
+                align-items: center;
+                padding: 12px;
+                transition-duration: 2s;
+                .title-container{
+                    display: flex;
+                    flex-direction: column;
+                    font-size: 30px;
+                }
+                .material-icons{
+                    cursor: pointer;
+                    font-size: 30px;
+                    color: black;
+                }
+                img{
+                    width:150px
+                }
+            }
+            .card:hover{
+                background-color: #ffffff;
+                outline: 8px solid rgb(0, 149, 255);
+                box-shadow: 10px 10px 5px grey;
+            }
+        }
+     }
+}
