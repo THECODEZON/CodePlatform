@@ -8,12 +8,24 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            position: relative; 
+            overflow: hidden;
             .items-container{
                 color: white;
                 display: flex;
                 flex-direction: column;
                 align-items: center;
                 gap:1px;
+                position: relative;
+                z-index: 1; /* Above effect */
+                .finisher-header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%; 
+        height: 100%;
+        z-index: 0; /* Behind content */
+    }
                 img{
                     width: 750px;
                 }
@@ -41,6 +53,23 @@
                 }
             }
         }
+        .left-container {
+  position: relative;
+  overflow: hidden;
+  .finisher-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; // Behind content
+  }
+  .items-container {
+    position: relative;
+    z-index: 1; // Above effect
+    // ...existing styles...
+  }
+}
 
 
 }
